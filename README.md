@@ -33,15 +33,9 @@ Module 4 - Vaccine Market Access Decision-Making
 
 * [WHO Global Vaccine Market Report](https://www.who.int/publications/m/item/2025-who-global-vaccine-market-report) | Vaccine market intelligence |
 
-* [Immunostruct](https://huggingface.co/ChenLiu1996/ImmunoStruct) | Immunostruct source code, model weights and research datasets | [Published Nature Article] Givechian, K.B., Rocha, J.F., Liu, C. et al. ImmunoStruct enables multimodal deep learning for immunogenicity prediction. Nat Mach Intell 8, 70–83 (2026). https://doi.org/10.1038/s42256-025-01163-y |
+* [Immunostruct](https://huggingface.co/ChenLiu1996/ImmunoStruct) | Immunostruct source code, model weights and research datasets | 
 
-@article{givechian2026immunostruct,
-  title={ImmunoStruct enables multimodal deep learning for immunogenicity prediction},
-  author={Givechian, Kevin Bijan and Rocha, Jo{\~a}o Felipe and Liu, Chen and Yang, Edward and Tyagi, Sidharth and Greene, Kerrie and Ying, Rex and Caron, Etienne and Iwasaki, Akiko and Krishnaswamy, Smita},
-  journal={Nature Machine Intelligence},
-  volume={8},
-  pages={70--83},
-  year={2026},
-  publisher={Nature Publishing Group UK London}
-}
+* _ImmunoStruct Nature Article:_  Givechian, K.B., Rocha, J.F., Liu, C. et al. ImmunoStruct enables multimodal deep learning for immunogenicity prediction. Nat Mach Intell 8, 70–83 (2026). https://doi.org/10.1038/s42256-025-01163-y |
+
+
 
