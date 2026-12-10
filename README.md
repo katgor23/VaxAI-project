@@ -19,10 +19,15 @@ Module 4 - Vaccine Market Access Decision-Making
 
 ## Sources 
 
-[CIDRAP Vaccine Technology Landscape](https://ivr.cidrap.umn.edu/universal-influenza-vaccine-technology-landscape) | Next-generation vaccine pipeline |
-[ClinicalTrials.gov](https://clinicaltrials.gov/) | Historical clinical development data |
-[AACT Database](https://aact.ctti-clinicaltrials.org/landing) | SQL-accessible clinical trial records and historical snapshots |
-[WHO Influenza Vaccine Assessment](https://www.who.int/publications/m/item/9789240117228) | Product characteristics and market scenario assumptions |
-[WHO Influenza Vaccination Coverage](https://immunizationdata.who.int/global/wiise-detail-page/influenza-vaccination-coverage) | Country-specific vaccination coverage |
-[CDC Influenza Burden and Vaccine Impact](https://www.cdc.gov/flu-burden/php/data-vis-vac/) | Historical epidemiological calibration |
-[WHO Global Vaccine Market Report](https://www.who.int/publications/m/item/2025-who-global-vaccine-market-report) | Vaccine market intelligence |
+* [CIDRAP Vaccine Technology Landscape](https://ivr.cidrap.umn.edu/universal-influenza-vaccine-technology-landscape) | Next-generation vaccine pipeline |
+
+* [ClinicalTrials.gov](https://clinicaltrials.gov/) | Historical clinical development data |
+
+* [AACT Database](https://aact.ctti-clinicaltrials.org/landing) | SQL-accessible clinical trial records and historical snapshots |
+
+* [WHO Influenza Vaccine Assessment](https://www.who.int/publications/m/item/9789240117228) | Product characteristics and market scenario assumptions |
+* [WHO Influenza Vaccination Coverage](https://immunizationdata.who.int/global/wiise-detail-page/influenza-vaccination-coverage) | Country-specific vaccination coverage |
+
+* [CDC Influenza Burden and Vaccine Impact](https://www.cdc.gov/flu-burden/php/data-vis-vac/) | Historical epidemiological calibration |
+
+* [WHO Global Vaccine Market Report](https://www.who.int/publications/m/item/2025-who-global-vaccine-market-report) | Vaccine market intelligence |
