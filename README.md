@@ -1,11 +1,11 @@
 # VaxAI-project
 
-## AI-Enabled Vaccine Development and Market Access Forecasting -
+## AI-Enabled Vaccine Development and Market Access Forecasting 
 
 * Developing a machine learning framework using historical clinical trial data to estimate vaccine development milestone probabilities.
 * Integrating epidemiological, clinical and market data into a probabilistic simulation evaluating accelerated vaccine introduction and global access strategies.
 * Deploying an interactive decision-support dashboard for scenario-based vaccine demand and population health impact forecasting.
-* Utilising Yale's Chen Liu's recent ImmunoStruct multimodal deep learning for immunogenicity prediction to integrate multiple types of evidence for evaluating predictive performances
+* Utilising ImmunoStruct multimodal deep learning for immunogenicity prediction to integrate multiple types of evidence for evaluating predictive vaccine performances.
 
 ## Overview 
 
